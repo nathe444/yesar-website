@@ -50,7 +50,7 @@ export const businesses = [
     title: "Yesar MEP",
     body: "Designing and installing mechanical, electrical, and plumbing systems built for long-term building performance.",
     featured: false,
-    href: "/coming-soon?unit=mep",
+    href: "/mep",
   },
   {
     unit: "Business unit 05",
