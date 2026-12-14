@@ -57,7 +57,7 @@ export const businesses = [
     title: "Yesar Pre-Stressing",
     body: "Specialist prestressed and post-tensioned concrete solutions for longer spans, leaner structures, and stronger frames.",
     featured: false,
-    href: "/coming-soon?unit=pre-stressing",
+    href: "/pre-stressing",
   },
   {
     unit: "Business unit 06",
